@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated.** This project is no longer maintained and is kept for reference only. Issues and pull requests are not monitored.
+
 # 2016
 
 * [Frictionless unit testing in javascript with Browser-TAP](./2016-04-22-browser-tap.md)
